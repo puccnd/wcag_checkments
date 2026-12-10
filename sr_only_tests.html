@@ -16,12 +16,15 @@
 
 <!-- A 组：现状 -->
 <div>
+<p><h2>方案1：使用sr-only元素来绕过“无可视化文本”的错误</h2></p>
 <button class="test1"><span class="test1-span sr-only">搜索</span><svg aria-hidden="true" width="35" height="35" viewBox="0 0 35 35" xmlns="http://www.w3.org/2000/svg"><rect width="35" height="35" fill="none"/><rect x="10" y="8" width="5" height="19" fill="black" rx="1"/><rect x="20" y="8" width="5" height="19" fill="black" rx="1"/></svg></button>
+<ul><li>ACE ok</li></ul>
 </div>
 
 <div>
-<!-- B 组：只给属性，不落文本 -->
+<p><h2>方案2：不用文本，只有属性</h2></p>
 <button class="test2" aria-label="搜索"><svg aria-hidden="true" width="35" height="35" viewBox="0 0 35 35" xmlns="http://www.w3.org/2000/svg"><rect width="35" height="35" fill="none"/><rect x="10" y="8" width="5" height="19" fill="black" rx="1"/><rect x="20" y="8" width="5" height="19" fill="black" rx="1"/></svg></button>
+<ul><li>ACE ok</li><li>Skynet ok</li></ul>
 </div>
 
 </main>
